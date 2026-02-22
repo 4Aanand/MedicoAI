@@ -17,7 +17,7 @@ mediscan-ai/
 │   ├── styles/
 │   │   └── global.css          ← Global CSS variables and base styles
 │   ├── utils/
-│   │   ├── claudeApi.js        ← All Claude AI API calls (medicine, disease, scan)
+│   │   ├── claudeApi.js        ← All GROQ  AI API calls (medicine, disease, scan)
 │   │   └── buyLinks.js         ← Generates "where to buy" store links
 │   ├── hooks/
 │   │   └── useSearchHistory.js ← Custom hook to track recent searches
@@ -55,23 +55,23 @@ The app opens at: http://localhost:3000
 
 ---
 
-## 🔑 How the Claude AI API Works
-
-The app uses the Anthropic Claude API (`claude-sonnet-4-20250514`).
-
-**API Endpoint:** `https://api.anthropic.com/v1/messages`
+## 🔑 How the GROQ AI API Works
 
 **Example request (simplified):**
 ```js
-fetch("https://api.anthropic.com/v1/messages", {
-  method: "POST",
-  headers: { "Content-Type": "application/json" },
-  body: JSON.stringify({
-    model: "claude-sonnet-4-20250514",
-    max_tokens: 1500,
-    messages: [{ role: "user", content: "Tell me about Paracetamol" }]
-  })
-})
+  const response = await fetch(API_URL, {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json",
+      "Authorization": `Bearer ${API_KEY}`,
+    },
+    body: JSON.stringify({
+      model: MODEL,
+      max_tokens: 1500,
+      messages: [
+      ],
+    }),
+  });
 ```
 
 All API logic is in `src/utils/claudeApi.js`.
