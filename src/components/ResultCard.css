@@ -1,0 +1,100 @@
+/* ============================================================
+   ResultCard.css — Styles for the AI result display card
+   ============================================================ */
+
+/* Card with left green border accent + fade-up entrance animation */
+.result-card {
+  background: var(--card);
+  border-radius: 24px;
+  padding: 32px;
+  box-shadow: var(--shadow);
+  border-left: 5px solid var(--green-light);
+  animation: fadeUp 0.4s ease; /* Defined in global.css */
+  margin-bottom: 28px;
+}
+
+/* ---- Card Header ---- */
+.result-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--border);
+}
+
+.result-icon {
+  font-size: 32px;
+}
+
+.result-title {
+  font-family: "Syne", sans-serif;
+  font-weight: 800;
+  font-size: 26px;
+  color: var(--green);
+  text-transform: capitalize;
+}
+
+/* ---- AI Content Body ----
+   These styles target the HTML tags that Claude generates
+   (h3, p, ul, li, strong) */
+.result-body {
+  line-height: 1.8;
+  color: var(--text);
+  font-size: 15px;
+}
+
+/* Section headings from Claude */
+.result-body h3 {
+  font-family: "Syne", sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  color: var(--teal);
+  margin-top: 24px;
+  margin-bottom: 10px;
+  padding: 10px 14px;
+  background: var(--accent);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* First h3 shouldn't have top margin */
+.result-body h3:first-child {
+  margin-top: 0;
+}
+
+/* Paragraphs */
+.result-body p {
+  margin-bottom: 10px;
+  color: var(--text);
+}
+
+/* Bullet lists */
+.result-body ul {
+  padding-left: 22px;
+  margin-bottom: 12px;
+}
+
+.result-body li {
+  margin-bottom: 6px;
+  color: var(--text);
+}
+
+/* Bold text */
+.result-body strong {
+  color: var(--teal);
+  font-weight: 600;
+}
+
+/* Disclaimer paragraph at the bottom */
+.result-body p:last-child {
+  margin-top: 16px;
+  padding: 12px 16px;
+  background: #fffbe6;
+  border: 1px solid #f0c040;
+  border-radius: 10px;
+  font-size: 13px;
+  color: #7a6010;
+}

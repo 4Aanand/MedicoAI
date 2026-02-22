@@ -1,0 +1,22 @@
+/* ============================================================
+   Disclaimer.css
+   ============================================================ */
+
+.disclaimer {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  background: #fffbe6;
+  border: 1px solid #f0c040;
+  border-radius: 14px;
+  padding: 14px 18px;
+  margin-bottom: 28px;
+  color: #7a6010;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.disclaimer-icon {
+  font-size: 18px;
+  flex-shrink: 0;
+}

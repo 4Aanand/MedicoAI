@@ -1,0 +1,79 @@
+/* ============================================================
+   src/styles/global.css
+   Global styles for the entire application.
+   We use CSS Variables (--varname) so colors are easy to change.
+   ============================================================ */
+
+/* ---- CSS Variables (Design Tokens) ---- */
+:root {
+  --bg: #f0f4f1;           /* Page background — soft mint green */
+  --card: #ffffff;          /* Card/panel background — white */
+  --green: #1a7a4a;         /* Primary green — buttons, accents */
+  --green-light: #2ecc72;   /* Lighter green for highlights */
+  --teal: #0d5c63;          /* Dark teal for headings */
+  --accent: #e8f5ee;        /* Very light green for input backgrounds */
+  --red: #e74c3c;           /* Error/danger color */
+  --text: #1a2e20;          /* Main text color — dark green-black */
+  --muted: #5a7a65;         /* Secondary/muted text — lighter green */
+  --border: #d0e8da;        /* Borders and dividers */
+  --shadow: 0 4px 24px rgba(26, 122, 74, 0.1); /* Soft green shadow */
+}
+
+/* ---- Reset: Remove default browser styles ---- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box; /* Padding included in element width */
+  margin: 0;
+  padding: 0;
+}
+
+/* ---- Base Body Styles ---- */
+body {
+  font-family: "DM Sans", sans-serif; /* Clean, modern font for body */
+  background-color: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  line-height: 1.6;
+}
+
+/* ---- Headings use Syne (bolder, more distinctive font) ---- */
+h1, h2, h3, h4 {
+  font-family: "Syne", sans-serif;
+}
+
+/* ---- Smooth scrolling across the page ---- */
+html {
+  scroll-behavior: smooth;
+}
+
+/* ---- Utility: Hide scrollbar but keep scrolling ---- */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--accent);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 4px;
+}
+
+/* ---- Fade-up animation used for result cards ---- */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ---- Spinner rotation animation ---- */
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

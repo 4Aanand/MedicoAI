@@ -1,0 +1,58 @@
+/* ============================================================
+   TabBar.css — Styles for the tab navigation
+   ============================================================ */
+
+.tab-bar {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+/* Each tab button */
+.tab-btn {
+  flex: 1; /* All tabs share equal width */
+  padding: 14px 10px;
+  border-radius: 16px;
+  border: 2px solid var(--border);
+  background: var(--card);
+  cursor: pointer;
+  font-family: "Syne", sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--muted);
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+/* Hover state */
+.tab-btn:hover {
+  border-color: var(--green);
+  color: var(--green);
+  background: var(--accent);
+}
+
+/* Active (selected) state */
+.tab-btn.active {
+  background: var(--green);
+  border-color: var(--green);
+  color: #fff;
+  box-shadow: 0 4px 16px rgba(26, 122, 74, 0.3);
+}
+
+.tab-icon {
+  font-size: 18px;
+}
+
+.tab-label {
+  white-space: nowrap;
+}
+
+/* Mobile: stack tabs vertically */
+@media (max-width: 600px) {
+  .tab-bar {
+    flex-direction: column;
+  }
+}

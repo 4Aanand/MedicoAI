@@ -1,0 +1,28 @@
+/* ============================================================
+   LoadingSpinner.css
+   ============================================================ */
+
+.spinner-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 56px 24px;
+  gap: 18px;
+}
+
+/* The spinning circle using CSS border trick */
+.spinner {
+  width: 52px;
+  height: 52px;
+  border: 5px solid var(--border);      /* Light grey base */
+  border-top-color: var(--green);        /* Green top segment that "spins" */
+  border-radius: 50%;
+  animation: spin 0.85s linear infinite; /* spin keyframe from global.css */
+}
+
+.spinner-text {
+  color: var(--muted);
+  font-size: 15px;
+  text-align: center;
+}

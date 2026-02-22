@@ -1,0 +1,50 @@
+/* ============================================================
+   App.css — Top-level layout styles for the app wrapper
+   ============================================================ */
+
+/* The root app div — takes up the full viewport height */
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* The main content area: centered and padded */
+.main-content {
+  max-width: 1100px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 20px 60px;
+  flex: 1; /* Takes remaining space so footer stays at bottom */
+}
+
+/* ---- Footer ---- */
+.footer {
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+  padding: 24px 20px 40px;
+  border-top: 1px solid var(--border);
+  margin-top: auto;
+}
+
+.footer p {
+  margin-bottom: 4px;
+}
+
+/* ---- Shared .btn class (can be used anywhere) ---- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 14px 24px;
+  border-radius: 14px;
+  border: none;
+  cursor: pointer;
+  font-family: "Syne", sans-serif;
+  font-weight: 700;
+  font-size: 15px;
+  transition: all 0.2s ease;
+  text-decoration: none;
+}

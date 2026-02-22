@@ -1,0 +1,123 @@
+/* ============================================================
+   SearchBox.css — Styles for the search panel
+   ============================================================ */
+
+/* White card container */
+.search-box {
+  background: var(--card);
+  border-radius: 24px;
+  padding: 28px;
+  box-shadow: var(--shadow);
+  margin-bottom: 28px;
+}
+
+/* Section label above the input */
+.search-label {
+  font-family: "Syne", sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  color: var(--text);
+  margin-bottom: 18px;
+}
+
+/* Row containing input + button side by side */
+.search-row {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap; /* Wrap to separate lines on small screens */
+}
+
+/* The text input field */
+.search-input {
+  flex: 1; /* Takes all remaining space */
+  min-width: 200px;
+  padding: 14px 18px;
+  border-radius: 14px;
+  border: 2px solid var(--border);
+  background: var(--accent);
+  font-family: "DM Sans", sans-serif;
+  font-size: 15px;
+  color: var(--text);
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.search-input::placeholder {
+  color: var(--muted);
+}
+
+/* Highlight border when focused */
+.search-input:focus {
+  border-color: var(--green);
+}
+
+.search-input:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Primary green button (shared class used across app) */
+.btn-primary {
+  padding: 14px 28px;
+  border-radius: 14px;
+  border: none;
+  cursor: pointer;
+  font-family: "Syne", sans-serif;
+  font-weight: 700;
+  font-size: 15px;
+  background: var(--green);
+  color: #fff;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: var(--teal);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 16px rgba(26, 122, 74, 0.3);
+}
+
+.btn-primary:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* ---- History Section ---- */
+.history-section {
+  margin-top: 18px;
+  padding-top: 18px;
+  border-top: 1px solid var(--border);
+}
+
+.history-label {
+  font-size: 13px;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+
+/* Row of history chips */
+.history-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* Individual clickable chip */
+.history-chip {
+  padding: 6px 14px;
+  border-radius: 20px;
+  background: var(--accent);
+  border: 1px solid var(--border);
+  font-family: "DM Sans", sans-serif;
+  font-size: 13px;
+  cursor: pointer;
+  color: var(--muted);
+  transition: all 0.2s;
+}
+
+.history-chip:hover {
+  background: var(--green);
+  color: #fff;
+  border-color: var(--green);
+}

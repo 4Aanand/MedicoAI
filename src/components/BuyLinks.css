@@ -1,0 +1,75 @@
+/* ============================================================
+   BuyLinks.css — Styles for the "Where to Buy" section
+   ============================================================ */
+
+.buy-section {
+  margin-top: 24px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border); /* Visual separator from results above */
+}
+
+.buy-heading {
+  font-family: "Syne", sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  color: var(--teal);
+  margin-bottom: 14px;
+}
+
+/* Row of store buttons */
+.buy-links-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* Base button style */
+.buy-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 18px;
+  border-radius: 10px;
+  font-family: "Syne", sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  text-decoration: none; /* Remove underline from links */
+  transition: all 0.2s;
+}
+
+/* Store-specific colors */
+.buy-btn.amazon {
+  background: #ff9900;
+  color: #fff;
+}
+.buy-btn.amazon:hover {
+  background: #e68900;
+  transform: translateY(-2px);
+}
+
+.buy-btn.walmart {
+  background: #0071dc;
+  color: #fff;
+}
+.buy-btn.walmart:hover {
+  background: #005cb2;
+  transform: translateY(-2px);
+}
+
+.buy-btn.cvs {
+  background: #cc0000;
+  color: #fff;
+}
+.buy-btn.cvs:hover {
+  background: #aa0000;
+  transform: translateY(-2px);
+}
+
+.buy-btn.google {
+  background: #4285f4;
+  color: #fff;
+}
+.buy-btn.google:hover {
+  background: #2c6fda;
+  transform: translateY(-2px);
+}
